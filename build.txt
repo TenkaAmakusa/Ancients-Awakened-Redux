@@ -1,0 +1,3 @@
+displayName = Ancients Awakaned Redux
+author = Tenka Amakusa
+version = 0.1
