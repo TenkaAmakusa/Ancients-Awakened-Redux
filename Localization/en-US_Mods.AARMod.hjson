@@ -15,6 +15,14 @@ Items: {
 		DisplayName: Diamond Saber
 		Tooltip: ""
 	}
+
+	AbyssalTwilight: {
+		Tooltip: ""
+		DisplayName: Abyssal Twilight
+	}
 }
 
-Projectiles.DiamondSaberProj.DisplayName: Diamond Saber Proj
+Projectiles: {
+	DiamondSaberProj.DisplayName: Diamond Saber Proj
+	AbyssalTwilightProj.DisplayName: Abyssal Twilight Proj
+}
